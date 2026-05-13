@@ -1,0 +1,46 @@
+.container {
+  color: white;
+  background-color: #1d1d1d;
+  display: flex;
+  justify-content: flex-start;
+  gap: 24px;
+  align-items: center;
+  height: 80px;
+  border: 2px solid gray;
+  border-radius: 6px;
+  overflow: hidden;
+  width: 100%;
+  padding-right: 24px;
+  box-sizing: border-box;
+}
+
+.songImage {
+  height: 100%;
+}
+
+.songInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1 0;
+}
+
+.songName {
+  font-size: 16px;
+  margin: 0;
+}
+
+.songArtist {
+  font-size: 12px;
+  margin: 0;
+}
+
+.songAlbum {
+  font-size: 10px;
+  margin: 0;
+}
+
+.songLength {
+  font-size: 14px;
+  margin: 0;
+}
